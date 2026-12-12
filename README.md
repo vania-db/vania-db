@@ -1,7 +1,7 @@
 # Hi 👋! My name is Vania!
 
 <p align="left">
-  <img src="https://avatars.githubusercontent.com/u/259720038?v=4&size=64" alt="Avatar o ilustración" width="220" align="left" style="margin-right: 20px;" />
+  <img src="https://avatars.githubusercontent.com/u/259720038?s=400&u=da59b5612f19062377e6df2543ea1afec7696014&v=4" alt="Avatar o ilustración" width="220" align="left" style="margin-right: 20px;" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" height="40" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" height="40" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" height="40" />
