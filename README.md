@@ -18,3 +18,41 @@
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
+
+
+### V.
+
+# Vania DB
+
+**BTS SIO SLAM student & web developer**  
+I build web applications, interfaces, and practical digital tools — from static prototypes to full-stack PHP/MySQL projects.  
+Based in Carcassonne, France.
+
+[Portfolio](https://vania-db.github.io/portfolio/index.html) · [LinkedIn](TU_ENLACE_DE_LINKEDIN) · [Email](mailto:TU_CORREO)
+
+---
+
+### Selected Work
+
+- **[Portfolio BTS SIO SLAM](https://vania-db.github.io/portfolio/index.html)** → Personal portfolio with dark neon-violet UI, FR/ES/EN language selector, interactive competency matrix, and technological watch.
+- **[Agenda Cultural](https://vania-db.github.io/agenda-cultural/)** → Static cultural calendar with color-coded sub-agendas, Google Calendar integration, automatic past-event archiving, and form-to-GitHub publishing.
+- **[HUMANOVA](https://humanova.alwaysdata.net/frontend/index.html)** → Interactive futuristic museum web app with 360° room views, a 2006–2046 innovation timeline, a "Cyber Escape Challenge" mini-game, and an AI assistant (La Nuit de l'Info 2026).
+- **[Christmas Letter Pages](https://vania-db.github.io/christmas-letter-pages/)** → Interactive 3D holiday card web app with code-protected unlocking, background music, and print/PDF export.
+- **[CasPompierPHP](https://github.com/vania-db/CasPompierPHP)** → Dynamic PHP/MySQL web application project.
+- **[PhotoForYou](https://github.com/vania-db/PhotoForYou)** → Web development project built with PHP and MySQL.
+- **[Canal du Midi](https://vania-db.github.io/canal_du_midi/)** → Static web project hosted on GitHub Pages.
+
+---
+
+### Tools & Stack
+
+- **Languages** → PHP, JavaScript, HTML, CSS, SQL
+- **Database** → MySQL
+- **Automation & Integration** → Google Apps Script, GitHub API, Tally / Google Forms, Google Sheets
+- **Tools & Workflow** → Git, GitHub, GitHub Actions, VS Code, draw.io (UML)
+- **Hosting** → GitHub Pages, Alwaysdata, InfinityFree
+
+---
+
+Building practical, clean, and maintainable web solutions.
+
